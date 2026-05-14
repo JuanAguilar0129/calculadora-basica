@@ -1,0 +1,10 @@
+﻿*   0ac09f8 merge: integrar función es_par desde feature/mi-programa
+|\  
+| * 5042504 feat: agregar función verificar número par
+|/  
+*   35a5751 merge: integrar función calcular descuento desde feature/mi-funcion
+|\  
+| * ad9ee87 feat: agregar función calcular descuento
+|/  
+* 1121a8f docs: agregar fecha al archivo de presentación
+* cc8cf3c feat: agregar presentación del estudiante
