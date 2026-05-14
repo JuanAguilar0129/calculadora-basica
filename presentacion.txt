@@ -1,0 +1,4 @@
+Nombre: Juan Esteban Aguilar
+Programa: Ingeniería de Sistemas
+Lenguaje elegido: Python
+Descripción del proyecto: Programa básico con funciones matemáticas
